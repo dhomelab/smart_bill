@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'providers/bill_provider.dart';
-import 'screens/create_bill_screen.dart';
+import 'screens/home_screen.dart';
 
 void main() {
   runApp(
@@ -21,7 +21,7 @@ class MyApp extends StatelessWidget {
       title: 'Smart Bill',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(primarySwatch: Colors.blue, useMaterial3: true),
-      home: const CreateBillScreen(), // Langsung buka halaman tagihan
+      home: const HomeScreen(),
     );
   }
 }
